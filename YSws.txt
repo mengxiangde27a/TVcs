@@ -15,6 +15,10 @@ CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 CGTN西语,https://0472.org/hls/cgtnx.m3u8
 CGTN阿语,https://0472.org/hls/cgtna.m3u8
+CCTV5+,http://120.76.248.139/live/bfgd/4200000246.m3u8
+CCTV15,http://120.76.248.139/live/bfgd/4200000133.m3u8
+CCTV17,http://120.76.248.139/live/bfgd/4200000204.m3u8
+CETV1,http://120.76.248.139/live/bfgd/4200000135.m3u8
 卫视频道,#genre#
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
@@ -29,3 +33,15 @@ CGTN阿语,https://0472.org/hls/cgtna.m3u8
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 广东卫视,http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+北京卫视,http://120.76.248.139/live/bfgd/4200000083.m3u8
+广西卫视,http://120.76.248.139/live/bfgd/4200000116.m3u8
+海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
+河北卫视,http://120.76.248.139/live/bfgd/4200000108.m3u8
+湖北卫视,http://120.76.248.139/live/bfgd/4200000102.m3u8
+宁夏卫视,http://120.76.248.139/live/bfgd/4200000118.m3u8
+农林卫视,http://120.76.248.139/live/bfgd/4200000122.m3u8
+青海卫视,http://120.76.248.139/live/bfgd/4200000111.m3u8
+山东卫视,http://120.76.248.139/live/bfgd/4200000099.m3u8
+深圳卫视,http://120.76.248.139/live/bfgd/4200000100.m3u8
+云南卫视,http://120.76.248.139/live/bfgd/4200000482.m3u8
+黑龙江卫视,http://120.76.248.139/live/bfgd/4200000095.m3u8
